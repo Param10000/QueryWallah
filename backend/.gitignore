@@ -1,0 +1,16 @@
+# Node Dependency Directory
+node_modules/
+
+# Private Environment Configs
+.env
+.env.local
+
+# Sandbox Uploads Directory (contains user sqlite/csv datasets)
+uploads/
+
+# Temporary Scratch Files
+scratch/
+
+# Diagnostic Logs
+*.log
+npm-debug.log*

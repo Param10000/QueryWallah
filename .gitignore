@@ -1,0 +1,29 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Project-specific database ignore
+mongodb_data/
+
+# Backend isolated uploads & private environment configurations
+backend/uploads/
+backend/.env
+backend/scratch/
+
+# Frontend builds
+frontend/dist/
+frontend/node_modules/
+frontend/.env.local
+frontend/.env.*.local
+
+# OS Metadata
+.DS_Store
+Thumbs.db
